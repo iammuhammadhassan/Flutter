@@ -7,12 +7,15 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("My App",style: TextStyle(color: Color.fromARGB(255, 249, 250, 250)),), 
-        backgroundColor: Colors.black,  
+        title: const Text(
+          "My App",
+          style: TextStyle(color: Color.fromARGB(255, 253, 255, 255)),
+        ),
+        backgroundColor: const Color.fromARGB(255, 4, 6, 7),
         centerTitle: true,
       ),
       body: const Center(
-        child: Text("Asslamo Alaikum"),
+        child: Text("Asslam o Alaikum", style: TextStyle(fontSize: 30)),
       ),
       drawer: Drawer(),
     );
