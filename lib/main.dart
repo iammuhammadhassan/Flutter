@@ -24,8 +24,11 @@ class MyApp extends StatelessWidget {
         fontFamily: GoogleFonts.lato().fontFamily,
       ),
 
-      initialRoute: MyRoutes.homeRoute,
-      routes: {MyRoutes.logginRoute: (context) => LoginPage(), MyRoutes.homeRoute: (context) => HomePage()},
+      initialRoute: MyRoutes.logginRoute,
+      routes: {
+        MyRoutes.logginRoute: (context) => LoginPage(),
+        MyRoutes.homeRoute: (context) => HomePage(),
+      },
     );
   }
 }
